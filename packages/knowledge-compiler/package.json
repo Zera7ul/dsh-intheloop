@@ -1,0 +1,12 @@
+{
+  "name": "@intheloop/knowledge-compiler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "知无不言知识编译模块：中文提示词、严格 JSON 解析、引用校验与重新编号（纯 Node，无 DSH 依赖）",
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "test": "node test/run-all.mjs",
+    "test:node": "node --test test/*.test.mjs"
+  }
+}

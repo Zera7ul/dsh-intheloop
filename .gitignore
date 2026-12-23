@@ -1,0 +1,7 @@
+node_modules/
+.npm-cache/
+_probe/
+.tmp/
+*.log
+# 测试运行时由 build-fixtures.mjs 生成（不提交产物）
+packages/knowledge-core/test/fixtures/generated/

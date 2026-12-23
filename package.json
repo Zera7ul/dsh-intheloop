@@ -1,0 +1,73 @@
+{
+  "name": "dsh-intheloop",
+  "version": "0.1.0",
+  "description": "In The Loop（知无不言）· DeepSeek Harness 插件：把明确选定的本地文件与目录，变成有来源、可追溯、人机共写的个人 Wiki。",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./packages/knowledge-ui/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib",
+    "packages",
+    "locale",
+    "LICENSE",
+    "README.md",
+    "!**/test/**"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "knowledge-base",
+    "wiki",
+    "personal-knowledge",
+    "in-the-loop",
+    "intheloop"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.3.0-rc.1 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "peerDependencies": {
+    "react": "^18.2.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "node-html-parser": "^7.0.1",
+    "pdfjs-dist": "^5.4.149",
+    "picomatch": "^4.0.3",
+    "yaml": "^2.8.1"
+  },
+  "scripts": {
+    "test": "node --test packages/knowledge-core/test/*.test.mjs packages/knowledge-compiler/test/*.test.mjs",
+    "test:integration": "node test/integration.test.mjs",
+    "test:ui": "node test/ui-smoke.cjs"
+  },
+  "license": "LicenseRef-MITNC-1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zera7ul/dsh-intheloop.git"
+  },
+  "homepage": "https://github.com/Zera7ul/dsh-intheloop#readme",
+  "bugs": {
+    "url": "https://github.com/Zera7ul/dsh-intheloop/issues"
+  }
+}

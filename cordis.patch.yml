@@ -1,0 +1,5 @@
+# 知无不言：Host 半边提供知识库核心服务、REST 接口与 AI 对话工具。
+# 浏览器半边由 package.json 的 dsh.client 声明加载。
+- insert:
+    - id: intheloop
+      name: 'dsh-intheloop'
